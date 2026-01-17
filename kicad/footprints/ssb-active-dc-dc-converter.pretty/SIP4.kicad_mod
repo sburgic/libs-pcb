@@ -1,0 +1,153 @@
+(footprint "SIP4"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5deb99df-89db-487b-9db8-0f69593e5d95")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SIP4"
+		(at 0 2.25 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1e4ae618-e874-4a25-8f26-dc81ad73bf2d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "52a4d70c-c810-4f01-8a1c-0d7f275963bc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "210e7255-586f-4be3-bce4-7287c0a59e17")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -5.84 0)
+		(end 5.84 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23290544-e637-4d8e-98f3-d9b418c1ab0f")
+	)
+	(fp_line
+		(start -5.84 6)
+		(end -5.84 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "16c36a96-5c7d-4151-807c-7c49365dbde2")
+	)
+	(fp_line
+		(start -5.84 6)
+		(end 5.84 6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "27cc1054-b780-4f20-8a57-4ac9f1693a04")
+	)
+	(fp_line
+		(start 5.84 0)
+		(end 5.84 6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d1690b37-bc34-40cc-9a87-45799014b8ee")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 3.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4390c0d6-e151-44db-84e5-117399f0f5f5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -3.81 4.65)
+		(size 1.2 1.2)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "172134eb-24c4-4725-bf00-c5df60dbcccf")
+	)
+	(pad "2" thru_hole circle
+		(at -1.27 4.65)
+		(size 1.2 1.2)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e7a2d0c3-108c-4aac-91ac-9a9cf95a58b6")
+	)
+	(pad "3" thru_hole circle
+		(at 1.27 4.65)
+		(size 1.2 1.2)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "14941e75-a8ff-4a9c-893b-c612442746e5")
+	)
+	(pad "4" thru_hole circle
+		(at 3.81 4.65)
+		(size 1.2 1.2)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e5840b12-c692-4ddd-9da6-2b6ada49b8cb")
+	)
+	(embedded_fonts no)
+	(model "${BL_3D}/ssb-active-dc-dc-convertor-th-tba-1-0310.step"
+		(offset
+			(xyz -40.75 -35.55 -11)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -180 -180 -0)
+		)
+	)
+)

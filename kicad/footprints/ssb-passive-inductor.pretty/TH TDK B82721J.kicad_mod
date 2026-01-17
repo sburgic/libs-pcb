@@ -1,0 +1,185 @@
+(footprint "TH TDK B82721J"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5ef86c87-d9ca-40ad-8d01-1e732e4ad7c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "TH TDK B82721J"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1734497b-72ef-47bc-9a88-9ea3744bf25e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bdc2926c-9759-4c41-934a-5f5beb89989d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aeb9b5a1-7db9-4523-9abe-59772b34f647")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "38b5a44c-94ff-49f1-b52c-b55f1f641453")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -9.1 -6.6)
+		(end 9.1 -6.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "fad3618d-c274-4eca-be02-c4ff1a6fb11b")
+	)
+	(fp_line
+		(start -9.1 0)
+		(end -9.1 -6.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "13288c69-4790-42ea-95ac-341606b69369")
+	)
+	(fp_line
+		(start -9.1 6.6)
+		(end -9.1 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "75f5b520-ae24-4e4c-bc91-a48c0f55c9fd")
+	)
+	(fp_line
+		(start -9.1 6.6)
+		(end 9.1 6.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f0fadd60-40e7-4196-b422-3043f754d1a7")
+	)
+	(fp_line
+		(start 9.1 0)
+		(end 9.1 -6.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2de042e7-0aaf-4d43-8805-3a4ba982bacf")
+	)
+	(fp_line
+		(start 9.1 6.6)
+		(end 9.1 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1adbc449-be70-4fe5-a5c9-14fac79d77a2")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "958aa33a-ecee-4cf8-b242-a7f22e81edd1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -2.5 -5)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f8fbbd0d-f643-423e-b821-e50f318829f8")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 -5)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "65ab7d56-3c47-4f9a-87b5-cc567f5ab4ac")
+	)
+	(pad "3" thru_hole circle
+		(at 2.5 5)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4ec12236-49eb-41e9-a600-17eecc10fdc6")
+	)
+	(pad "4" thru_hole circle
+		(at -2.5 5)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fb86a307-007d-446b-b8a4-f167078dcf8f")
+	)
+	(model "${BL_3D}/ssb-passive-inductor-th-tdk-b82721j.step"
+		(offset
+			(xyz 0 0 11.75)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

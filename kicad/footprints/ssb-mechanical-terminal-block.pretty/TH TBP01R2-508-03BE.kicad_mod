@@ -1,0 +1,239 @@
+(footprint "TH TBP01R2-508-03BE"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.254 -6.604 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2e5696d7-5720-452a-a41e-3d5e0302e054")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "TH TBP01R2-508-03BE"
+		(at 0 -5.588 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4abdcf93-3912-4a99-8b57-12693404bdf8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -4.318 -3.112 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7ab2fa69-8a3c-4ddb-b441-9944e386c248")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -4.318 -3.112 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4e9e0877-ec54-4e0a-aba1-8558c67b73f7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -8.42 -4.59)
+		(end 8.42 -4.59)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b9517086-f41d-4818-b67f-8a15b1ec3871")
+	)
+	(fp_line
+		(start -8.42 3.91)
+		(end -8.42 -4.59)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "899cbdac-1a35-4a90-b096-6129f388b2c0")
+	)
+	(fp_line
+		(start 8.42 -4.59)
+		(end 8.42 3.91)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c57dd8c0-e949-4ffb-b348-86dc50c70632")
+	)
+	(fp_line
+		(start 8.42 3.91)
+		(end -8.42 3.91)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a8541a68-44dc-42f2-acb1-18bdc669ec77")
+	)
+	(fp_line
+		(start -8.67 -4.84)
+		(end 8.67 -4.84)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9ecbd691-a0e3-4686-bfef-afb6b37a52b1")
+	)
+	(fp_line
+		(start -8.67 4.16)
+		(end -8.67 -4.84)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "17339dff-4f7e-4a86-be6f-8f8683559571")
+	)
+	(fp_line
+		(start 8.67 -4.84)
+		(end 8.67 4.16)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bcba3ebc-f213-4389-b036-a7d720f43e6c")
+	)
+	(fp_line
+		(start 8.67 4.16)
+		(end -8.67 4.16)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "924a1b20-8fe1-453b-af5c-6df6c6755d4f")
+	)
+	(fp_line
+		(start -8.42 -4.59)
+		(end 8.42 -4.59)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6b46d435-60ff-415a-9217-25aa6868729d")
+	)
+	(fp_line
+		(start -8.42 3.91)
+		(end -8.42 -4.59)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0bf50662-8bcb-4c21-b70e-cf020846396f")
+	)
+	(fp_line
+		(start 8.42 -4.59)
+		(end 8.42 3.91)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1af0ba72-2999-4c97-8313-8bac8b333dc6")
+	)
+	(fp_line
+		(start 8.42 3.91)
+		(end -8.42 3.91)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b55bc80c-1a5c-48bf-b2a4-2b3a590da02d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -4.318 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6dda6ee8-e8b6-477f-a478-59f60d2454df")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -5.08 0.01)
+		(size 2.55 2.55)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "2762e60b-4b6e-4119-9a40-b365835fd031")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 2.55 2.55)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "1f47d089-7455-46d7-a8c6-33dd6191463e")
+	)
+	(pad "3" thru_hole circle
+		(at 5.08 0.01)
+		(size 2.55 2.55)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "2d04735b-6174-434b-8639-f3a05d12da58")
+	)
+	(embedded_fonts no)
+	(model "${BL_3D}/ssb-mechanical-terminal-block-th-tbp01r2-508-03be.step"
+		(offset
+			(xyz -5.08 -3.81 21)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -90 -0)
+		)
+	)
+	(model "${BL_3D}/ssb-mechanical-terminal-block-th-tbp01p1-508-03be.step"
+		(offset
+			(xyz -5.08 -4.19 20.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -90 -0)
+		)
+	)
+)
